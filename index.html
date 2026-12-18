@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><link rel="stylesheet" href="style.css">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>#FATAL_ASCENT#</title>
@@ -467,7 +467,31 @@ body {
     </div>
   </div>
 
-  <div id="log"></div>
+  <div class="battle-stage" id="battle-stage">
+  <canvas id="battle-canvas"></canvas>
+
+  <div class="stage-label player-stage-label">
+    RUNNER_01 // VIRUS
+  </div>
+
+  <div class="stage-label enemy-stage-label">
+    FIREWALL // HOSTILE
+  </div>
+
+  <div class="wave-transition" id="wave-transition">
+    <div class="transition-shutter left-shutter"></div>
+    <div class="transition-shutter right-shutter"></div>
+
+    <div class="transition-message">
+      <div id="transition-title">BYPASS SUCCESS!</div>
+      <div id="transition-subtitle">
+        NEW FIREWALL DETECTED...
+      </div>
+    </div>
+  </div>
+</div>
+<div id="log"></div>
+<div id="log" class="battle-log"></div>
 
   <div class="input-area">
     <div class="controls-row">
@@ -1116,7 +1140,8 @@ function startGame() {
 }
 
 addLog("SYSTEM READY. SELECT START TO INITIALIZE.","log-sys");
-</script>
 
+</script>
+<script src="script.js"></script>
 </body>
 </html>
